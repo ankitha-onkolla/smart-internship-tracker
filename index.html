@@ -1,0 +1,274 @@
+<!-- SIDEBAR MENU -->
+
+<div class="sidebar">
+
+<div class="logo">
+🎓 Internship Tracker
+</div>
+
+<div class="menu">
+
+<button onclick="showPage('dashboard')">
+🏠 Dashboard
+</button>
+
+<button onclick="showPage('internships')">
+💼 Internships
+</button>
+
+<button onclick="showPage('applications')">
+📄 Applications
+</button>
+
+<button onclick="showPage('calendar')">
+📅 Calendar
+</button>
+
+<button onclick="showPage('assistant')">
+🤖 AI Assistant
+</button>
+
+<button onclick="showPage('resume')">
+📑 Resume Checker
+</button>
+
+<button onclick="showPage('notifications')">
+🔔 Notifications
+</button>
+
+<button onclick="showPage('profile')">
+👤 Profile
+</button>
+
+<button onclick="showPage('settings')">
+⚙ Settings
+</button>
+
+</div>
+
+</div>
+
+<!-- MAIN CONTENT -->
+
+<div class="main">
+
+<!-- DASHBOARD -->
+
+<div id="dashboard" class="page active">
+
+<h1>📊 Dashboard</h1>
+
+<div class="stats">
+
+<div class="stat pink">
+05 <br> Upcoming Deadlines
+</div>
+
+<div class="stat yellow">
+03 <br> Active Reminders
+</div>
+
+<div class="stat green">
+10 <br> AI Suggestions
+</div>
+
+<div class="stat blue">
+07 <br> Applications
+</div>
+
+</div>
+
+</div>
+
+<!-- INTERNSHIPS -->
+
+<div id="internships" class="page">
+
+<h1>💼 Internships</h1>
+
+<table>
+
+<tr>
+<th>Company</th>
+<th>Role</th>
+<th>Deadline</th>
+<th>Status</th>
+</tr>
+
+<tr>
+<td>Google</td>
+<td>Frontend Developer</td>
+<td>25 May 2026</td>
+<td><span class="status applied">Applied</span></td>
+</tr>
+
+<tr>
+<td>Microsoft</td>
+<td>Data Analyst</td>
+<td>30 May 2026</td>
+<td><span class="status interview">Interview</span></td>
+</tr>
+
+<tr>
+<td>Netflix</td>
+<td>UI/UX Designer</td>
+<td>05 June 2026</td>
+<td><span class="status selected">Selected</span></td>
+</tr>
+
+</table>
+
+</div>
+
+<!-- APPLICATIONS -->
+
+<div id="applications" class="page">
+
+<h1>📄 Applications</h1>
+
+<div class="card">
+Applied Companies: 12
+<br><br>
+Pending Responses: 5
+<br><br>
+Rejected: 2
+<br><br>
+Selected: 3
+</div>
+
+</div>
+
+<!-- CALENDAR -->
+
+<div id="calendar" class="page">
+
+<h1>📅 Calendar</h1>
+
+<div class="card">
+✔ Interview on 28 May
+<br><br>
+✔ Deadline on 30 May
+<br><br>
+✔ Resume Submission on 02 June
+</div>
+
+</div>
+
+<!-- AI ASSISTANT -->
+
+<div id="assistant" class="page">
+
+<h1>🤖 AI Assistant</h1>
+
+<div class="card">
+
+💡 Suggested Skills:
+<br><br>
+HTML, CSS, JavaScript, React
+<br><br>
+
+💡 Recommended Companies:
+<br><br>
+Google, Infosys, TCS
+
+</div>
+
+</div>
+
+<!-- RESUME -->
+
+<div id="resume" class="page">
+
+<h1>📑 Resume Checker</h1>
+
+<div class="card">
+
+Resume Score : 85%
+<br><br>
+
+✔ ATS Friendly
+<br><br>
+
+✔ Add More Projects
+
+</div>
+
+</div>
+
+<!-- NOTIFICATIONS -->
+
+<div id="notifications" class="page">
+
+<h1>🔔 Notifications</h1>
+
+<div class="card">
+
+✔ Google Deadline Tomorrow
+<br><br>
+
+✔ Microsoft Interview Scheduled
+<br><br>
+
+✔ Resume Uploaded Successfully
+
+</div>
+
+</div>
+
+<!-- PROFILE -->
+
+<div id="profile" class="page">
+
+<h1>👤 Profile</h1>
+
+<div class="card">
+
+Name : Student Name
+<br><br>
+
+Branch : CSE - Data Science
+<br><br>
+
+College : AVN Institute
+
+</div>
+
+</div>
+
+<!-- SETTINGS -->
+
+<div id="settings" class="page">
+
+<h1>⚙ Settings</h1>
+
+<div class="card">
+
+✔ Dark Mode
+<br><br>
+
+✔ Email Notifications
+<br><br>
+
+✔ AI Suggestions Enabled
+
+</div>
+
+</div>
+
+</div>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+function showPage(pageId){
+
+document.querySelectorAll('.page').forEach(page=>{
+page.style.display='none';
+});
+
+document.getElementById(pageId).style.display='block';
+
+}
+
+</script>

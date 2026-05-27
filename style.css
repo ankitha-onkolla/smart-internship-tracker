@@ -1,0 +1,76 @@
+/* INTERNSHIP DASHBOARD */
+
+.internship-dashboard{
+    margin-top:20px;
+    background: rgba(255,255,255,0.08);
+    padding:25px;
+    border-radius:25px;
+    backdrop-filter: blur(10px);
+}
+
+.internship-dashboard h2{
+    margin-bottom:20px;
+    color:white;
+}
+
+.dashboard-table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.dashboard-table th{
+    background:linear-gradient(45deg,#7b2ff7,#f107a3);
+    color:white;
+    padding:16px;
+    border-radius:12px;
+}
+
+.dashboard-table td{
+    background:rgba(255,255,255,0.06);
+    padding:18px;
+    text-align:center;
+    color:white;
+    border-bottom:10px solid transparent;
+}
+
+.company{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    justify-content:center;
+}
+
+.company img{
+    width:35px;
+    height:35px;
+}
+
+.status{
+    padding:8px 15px;
+    border-radius:20px;
+    font-size:14px;
+    font-weight:600;
+}
+
+.applied{
+    background:#ffe08a;
+    color:#111;
+}
+
+.interview{
+    background:#8ad1ff;
+    color:#111;
+}
+
+.selected{
+    background:#9cffb0;
+    color:#111;
+}
+
+.ai-box{
+    background:linear-gradient(45deg,#00dbde,#fc00ff);
+    padding:8px 14px;
+    border-radius:20px;
+    font-size:14px;
+    font-weight:600;
+}
